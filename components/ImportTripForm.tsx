@@ -10,6 +10,7 @@ const STAGES: StageDef[] = [
   { id: "read", label: "Reading", doing: "Reading the picture" },
   { id: "ai", label: "Planning", doing: "Working out the days" },
   { id: "create", label: "Creating", doing: "Creating your trip" },
+  { id: "pin", label: "Pinning", doing: "Finding each place on the map" },
 ];
 
 export function ImportTripForm() {
